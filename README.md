@@ -1,2 +1,2 @@
 # titanic-r
-a record of 890 titanic passangers: it they survived, their class in tha titanic, their names, gender and age
+titanic passenger data and an R script that calculates passenger count and average age and creates an age histogram.
